@@ -8,4 +8,5 @@
   * Squaring function is smooth & yields linear forms after differentiation. (nice for optimization)
   * "Convex" property => guarantees "global min" => algorithms will converge.
 * ### [Linear Regression] Why can’t I use 4th powers in the cost function? Don’t they have the nice properties of squares?
-  * Distance in Cartesian coordinates is found by >  srqt(sum of squares of distance from ) fdsgs
+  * Distance in Cartesian coordinates is found by `srqt(sum of squares of x,y,.. distances from origin)` (dist=error)
+  * So 4th powers lack this property.
