@@ -1,4 +1,8 @@
 # [100DaysOfMLCode](https://github.com/sakthiram/100DaysOfMLCode/wiki/)
-* Learn
+* Machine Learning
   * [Andrew NG ML Course](https://github.com/sakthiram/100DaysOfMLCode/wiki/Andrew-NG-ML-Course)
-* Practice
+* Kaggle
+* Papers
+* Math
+* Deep Learning
+* Data Science
