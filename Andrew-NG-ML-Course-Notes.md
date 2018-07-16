@@ -8,7 +8,7 @@
       `T = the task of playing checkers.`
       `P = the probability that the program will win the next game.`
 * ### Supervised & Unsupervised learning
-  * Supervised: Correct answer will be given for each data sample. Cost function is derived by how much the prediction varies from this answer.
+  * Supervised: Correct answer y(i) will be given for each data sample x(i). Cost function is derived by how much the prediction varies from this answer.
     * Regression: Mapping input variables to continuous function
     * Classification: Mapping input variables to discrete categories
   * Unsupervised: Clustering/grouping of data based on relationships among input variables (features)
