@@ -23,3 +23,5 @@
   * So 4th powers lack this property.
 * ### Why does 1/(2 * m) make math easier?
   * When we differentiate the cost to calculate the gradient, we get a factor of 2 due to the exponent inside the sum. The two factors will cancel out, giving a slightly simpler formula
+* ### Linear Algebra Reference
+  * [Khan academy Tutorials](https://www.khanacademy.org/math/linear-algebra/)
