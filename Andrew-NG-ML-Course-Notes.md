@@ -7,7 +7,7 @@
       E = the experience of playing many games of checkers
       T = the task of playing checkers.
       P = the probability that the program will win the next game.
-* ### Supervised & Unsupervised learning examples
+* ### Supervised & Unsupervised learning
   * Supervised: Regression & Classification
   * Regression: Mapping input variables to continuous function
   * Classification: Mapping input variables to discrete categories
