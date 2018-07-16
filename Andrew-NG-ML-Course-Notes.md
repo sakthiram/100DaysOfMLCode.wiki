@@ -8,9 +8,9 @@
       `T = the task of playing checkers.`
       `P = the probability that the program will win the next game.`
 * ### Supervised & Unsupervised learning
-  * Supervised: Regression & Classification
-  * Regression: Mapping input variables to continuous function
-  * Classification: Mapping input variables to discrete categories
+  * Supervised: Correct answer will be given for each data sample. Cost function is derived by how much the prediction varies from this answer.
+    * Regression: Mapping input variables to continuous function
+    * Classification: Mapping input variables to discrete categories
   * Unsupervised: Clustering/grouping of data based on relationships among input variables (features)
 * ### [Linear Regression] Why is the cost function about the sum of SQUARES, rather than sum of absolute/cubes?
   * It isn't the only possible cost function, but it has many nice properties.
